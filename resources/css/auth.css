@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #1e1b2e;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-card {
+    width: 1100px;
+    height: 650px;
+    background: #26233a;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* BAL OLDAL */
+
+.auth-left {
+    width: 50%;
+    background: url('/images/auth-bg.jpg') center center / cover no-repeat;
+}
+
+/* JOBB OLDAL */
+
+.auth-right {
+    width: 50%;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-wrapper h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.login-link {
+    margin-bottom: 30px;
+    color: #aaa;
+}
+
+.login-link a {
+    color: #8b5cf6;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #3b375a;
+    background: #2f2b45;
+    color: white;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #8b5cf6;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, #7c3aed, #a855f7);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* RESZPONZÍV */
+
+@media (max-width: 900px) {
+    .auth-card {
+        flex-direction: column;
+        width: 95%;
+        height: auto;
+    }
+
+    .auth-left {
+        width: 100%;
+        height: 250px;
+    }
+
+    .auth-right {
+        width: 100%;
+        padding: 30px;
+    }
+}
